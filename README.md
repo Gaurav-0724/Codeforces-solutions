@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 40 | 16 |
+| 42 | 16 |
 
 ---
 
@@ -15,19 +15,19 @@
 - [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (4)
 - [brute force](#brute-force) (5)
-- [combinatorics](#combinatorics) (2)
+- [combinatorics](#combinatorics) (4)
 - [constructive algorithms](#constructive-algorithms) (6)
-- [data structures](#data-structures) (2)
+- [data structures](#data-structures) (3)
 - [dp](#dp) (13)
 - [games](#games) (1)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (15)
 - [implementation](#implementation) (7)
-- [math](#math) (14)
+- [math](#math) (16)
 - [number theory](#number-theory) (6)
-- [sortings](#sortings) (2)
-- [strings](#strings) (3)
-- [two pointers](#two-pointers) (2)
+- [sortings](#sortings) (3)
+- [strings](#strings) (4)
+- [two pointers](#two-pointers) (3)
 
 ---
 
@@ -67,6 +67,8 @@
 |---|---------|------------|----------|
 | 1879C | [Make it Alternating](https://codeforces.com/contest/1879/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1879/C%20-%20Make%20it%20Alternating/solution.cpp) |
 | 2182C | [Production of Snowmen](https://codeforces.com/contest/2182/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2182/C%20-%20Production%20of%20Snowmen/solution.cpp) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.cpp) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 
 ### constructive algorithms
 
@@ -85,6 +87,7 @@
 |---|---------|------------|----------|
 | 1915E | [Romantic Glasses](https://codeforces.com/contest/1915/problem/E) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1915/E%20-%20Romantic%20Glasses/solution.cpp) |
 | 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.cpp) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 
 ### dp
 
@@ -166,6 +169,8 @@
 | 2222C | [Median Partition](https://codeforces.com/contest/2222/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2222/C%20-%20Median%20Partition/solution.cpp) |
 | 2244D | [Yaroslav and Productivity](https://codeforces.com/contest/2244/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2244/D%20-%20Yaroslav%20and%20Productivity/solution.cpp) |
 | 2252B | [Always Changing](https://codeforces.com/contest/2252/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2252/B%20-%20Always%20Changing/solution.cpp) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.cpp) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 
 ### number theory
 
@@ -184,6 +189,7 @@
 |---|---------|------------|----------|
 | 1857C | [Assembly via Minimums](https://codeforces.com/contest/1857/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1857/C%20-%20Assembly%20via%20Minimums/solution.cpp) |
 | 1931E | [Anna and the Valentine's Day Gift](https://codeforces.com/contest/1931/problem/E) | 1400 | [C++17 (GCC 7-32)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1931/E%20-%20Anna%20and%20the%20Valentine's%20Day%20Gift/solution.cpp) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 
 ### strings
 
@@ -192,6 +198,7 @@
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.cpp) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.cpp) |
 | 2252B | [Always Changing](https://codeforces.com/contest/2252/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2252/B%20-%20Always%20Changing/solution.cpp) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.cpp) |
 
 ### two pointers
 
@@ -199,6 +206,7 @@
 |---|---------|------------|----------|
 | 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.cpp) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.cpp) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 
 ---
 
