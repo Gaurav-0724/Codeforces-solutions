@@ -31,7 +31,7 @@ void solve() {
     maxi +=z;
     mini-=z;
  
-    ll ans = maxi*(maxi+1)/2 + mini*(mini+1)/2 + 1;
+    ll ans = (maxi*(maxi+1))/2 + (mini*(mini+1))/2 + 1;
     cout<<ans<<endl;
    
 }
