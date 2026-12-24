@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 46 | 16 |
+| 47 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (7)
+- [Uncategorized](#uncategorized) (8)
 - [binary search](#binary-search) (4)
 - [brute force](#brute-force) (5)
 - [combinatorics](#combinatorics) (4)
@@ -42,6 +42,7 @@
 | 2248B | [Merge to Match](https://codeforces.com/contest/2248/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2248/B%20-%20Merge%20to%20Match/solution.cpp) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
 ### binary search
 
