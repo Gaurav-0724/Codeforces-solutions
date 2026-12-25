@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 47 | 16 |
+| 48 | 16 |
 
 ---
 
@@ -22,8 +22,8 @@
 - [games](#games) (1)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (17)
-- [implementation](#implementation) (8)
-- [math](#math) (16)
+- [implementation](#implementation) (9)
+- [math](#math) (17)
 - [number theory](#number-theory) (6)
 - [sortings](#sortings) (3)
 - [strings](#strings) (4)
@@ -157,6 +157,7 @@
 | 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.cpp) |
 | 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.cpp) |
 | 2275E | [Repentance Is Already on the Way](https://codeforces.com/contest/2275/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2275/E%20-%20Repentance%20Is%20Already%20on%20the%20Way/solution.cpp) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 
 ### math
 
@@ -178,6 +179,7 @@
 | 2252B | [Always Changing](https://codeforces.com/contest/2252/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2252/B%20-%20Always%20Changing/solution.cpp) |
 | 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.cpp) |
 | 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 
 ### number theory
 
