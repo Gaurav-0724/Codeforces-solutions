@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 54 | 17 |
+| 55 | 17 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [Uncategorized](#uncategorized) (8)
 - [binary search](#binary-search) (4)
-- [bitmasks](#bitmasks) (2)
+- [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (5)
 - [combinatorics](#combinatorics) (4)
 - [constructive algorithms](#constructive-algorithms) (8)
@@ -24,7 +24,7 @@
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (20)
 - [implementation](#implementation) (10)
-- [math](#math) (19)
+- [math](#math) (20)
 - [number theory](#number-theory) (7)
 - [sortings](#sortings) (4)
 - [strings](#strings) (4)
@@ -60,6 +60,7 @@
 |---|---------|------------|----------|
 | 2171C2 | [Renako Amaori and XOR Game (hard version)](https://codeforces.com/contest/2171/problem/C2) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2171/C2%20-%20Renako%20Amaori%20and%20XOR%20Game%20(hard%20version)/solution.cpp) |
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.cpp) |
+| 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 
 ### brute force
 
@@ -197,6 +198,7 @@
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
+| 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gaurav-0724/Codeforces-solutions/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 
 ### number theory
 
